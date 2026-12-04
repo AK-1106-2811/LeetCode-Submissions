@@ -1,3 +1,15 @@
 # LeetCode-Submissions
 Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+<!---LeetCode Topics End-->
