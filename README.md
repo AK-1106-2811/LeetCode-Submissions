@@ -24,8 +24,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
