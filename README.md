@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -33,4 +34,28 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 <!---LeetCode Topics End-->
