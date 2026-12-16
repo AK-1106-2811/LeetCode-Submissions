@@ -5,15 +5,26 @@ on:
     - cron: "30 14 * * *"
 permissions:
   contents: write
+concurrency:
+  group: sync-leetcode
+  cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - name: Sync
-        uses: joshcai/leetcode-sync@v1.7
-        with:
-          github-token: ${{ github.token }}
-          leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
-          leetcode-session: ${{ secrets.LEETCODE_SESSION }}
-          verbose: true
-          commit-header: "[LeetCode Sync]"
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Sync accepted solutions to LeetHub paths
+        env:
+          LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
+        run: python3 .github/sync_leetcode.py
+      - name: Commit changes without overwriting concurrent uploads
+        run: |
+          git add -- .github/last-leetcode-submission [0-9]*-*/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "[LeetCode Sync] Update accepted submissions"
+          git push origin HEAD:main
