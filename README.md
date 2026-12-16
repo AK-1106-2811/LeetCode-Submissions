@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -65,5 +66,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 <!---LeetCode Topics End-->
