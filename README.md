@@ -7,11 +7,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
@@ -28,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
