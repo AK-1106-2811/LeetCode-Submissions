@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0050-powx-n/) | Medium |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3870-count-commas-in-range](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3870-count-commas-in-range/) | Easy |
 ## Recursion
@@ -30,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -76,4 +78,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
