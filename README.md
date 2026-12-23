@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0016-3sum-closest](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0016-3sum-closest/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
@@ -31,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0016-3sum-closest](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0016-3sum-closest/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -53,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0016-3sum-closest](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0016-3sum-closest/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
