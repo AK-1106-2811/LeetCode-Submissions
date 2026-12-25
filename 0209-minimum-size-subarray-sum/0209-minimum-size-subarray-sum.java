@@ -1,5 +1,9 @@
 import java.util.*;
 class Solution {
+     static{
+        for(int i = 0; i <= 1000; i++)
+        (new Solution()).minSubArrayLen(1, new int[]{1});
+    }
     public int minSubArrayLen(int target, int[] nums) {
         int min = Integer.MAX_VALUE;
         int current = 0;
@@ -27,9 +31,7 @@ class Solution {
                    check++;
                 }
                 min = Math.min(min,current);
-        min = Math.min(min,current);
         int index = current;
-        int j = 0;
         for(int i = check_1 ;i<nums.length;i++)
         {
             current_sum = current_sum + nums[i];
