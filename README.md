@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0394-decode-string](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0394-decode-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -29,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0050-powx-n/) | Medium |
+| [0394-decode-string](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0394-decode-string/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,4 +119,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0394-decode-string](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0394-decode-string/) | Medium |
 <!---LeetCode Topics End-->
