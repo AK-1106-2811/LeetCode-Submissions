@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -26,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3870-count-commas-in-range](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3870-count-commas-in-range/) | Easy |
+| [3894-traffic-signal-color](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
