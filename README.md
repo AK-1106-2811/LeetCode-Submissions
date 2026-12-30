@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0394-decode-string](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0394-decode-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0204-count-primes](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0204-count-primes/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -58,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
@@ -82,6 +85,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/AK-1106-2811/LeetCode-Submissions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Ordered Set
